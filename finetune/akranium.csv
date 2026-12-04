@@ -1,0 +1,2 @@
+date,base_model,method,hf_link,r,lora_alpha,learning_rate,epochs,max_seq_length,train_minutes,gpu,bench_base,bench_ft,format_err_base,format_err_ft,tool_acc_base,tool_acc_ft,arg_acc_ft,notes
+2026-12-04,unsloth/Qwen3.5-4B,qlora,https://huggingface.co/Akranium/eleco-qwen3.5-4b-lora-epoch2,16,16,0.0002,2,2048,18,T4,87.1,67.7,1.2,27.2,82.7,69.1,100,"Worse results overall because of overfitting, training loss at the end = 0.24 "
